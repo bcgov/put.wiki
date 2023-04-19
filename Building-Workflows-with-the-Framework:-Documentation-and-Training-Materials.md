@@ -1,6 +1,3 @@
-## Objective:
-The objective of this assignment is to create documentation and training materials to help users understand and build workflows aligned with the built framework. This will improve maintainability, allowing new resources to learn and efficiently use the platform.
-
 ## Outline:
 ### Introduction
 * Overview of the built framework
